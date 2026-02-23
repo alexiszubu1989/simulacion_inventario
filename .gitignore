@@ -1,0 +1,28 @@
+# ==========================================
+# IGNORAR DATOS (¡Muy importante para S&OP!)
+# ==========================================
+# Ignoramos todos los Excels y CSVs, pero mantenemos las carpetas
+data/raw/*.csv
+data/raw/*.xlsx
+data/outputs/*.csv
+
+# ==========================================
+# IGNORAR ARCHIVOS DE PYTHON Y JUPYTER
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ==========================================
+# IGNORAR ENTORNOS VIRTUALES
+# ==========================================
+venv/
+.venv/
+env/
+
+# ==========================================
+# IGNORAR ARCHIVOS DEL SISTEMA OPERATIVO Y VS CODE
+# ==========================================
+.DS_Store
+.vscode/
